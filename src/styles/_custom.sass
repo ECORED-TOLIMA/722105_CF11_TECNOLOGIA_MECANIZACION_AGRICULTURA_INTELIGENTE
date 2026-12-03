@@ -1,17 +1,49 @@
 @use 'variables' as *
+//- HERO DE LA PORTADA — todo se posiciona en % del panel, que en el artboard Portada va de
+//- x=136 a 1464 (1328 de ancho) y de y=100 a 659 (559 de alto). Las piezas son nodos
+//- hermanos del XD: `Grupo 1190508` (persona, 506x521 en 858,138), `Grupo 1190509` (mano con
+//- el check, 144x144 en 857,223) y `Grupo 1212624` (mano con el nivel, 154x152 en 1208,483).
+//- El bloque de texto va de x=242 a 732 (490) y arranca en y=203.
+//- Sólo en escritorio: por debajo de 992 px el kit apila y la columna de la ilustración se
+//- oculta, así que el aspect-ratio del panel no debe aplicarse.
+@media screen and (min-width: $bp-min-lg)
+  .banner-principal .tarjeta
+    position: relative
+    aspect-ratio: 1328 / 559
+
+  .banner-principal__info
+    position: absolute !important
+    left: 7.98%
+    top: 18.43%
+    width: 36.9% !important
+    padding: 0 !important
+
+  .banner-principal__img
+    position: static !important
+    padding: 0 !important
+    > img
+      position: absolute
+      left: 54.37%
+      top: 6.8%
+      width: 38.1%
+
+  .banner-principal-decorativo
+    &-1
+      top: 22%
+      left: 54.29%
+      width: 10.84%
+    &-2
+      top: 68.52%
+      left: 80.72%
+      width: 11.6%
+
 .banner-principal-decorativo
   &-1
     animation: float1 2.8s ease-in-out infinite alternate
     position: absolute
-    top: 68%
-    left: -10%
-    width: 20%
   &-2
     animation: float1 2.5s ease-in-out infinite alternate
     position: absolute
-    top: 30%
-    right: 10%
-    width: 20%
 
 
 @keyframes float1
@@ -21,16 +53,10 @@
   100%
     transform: translateY(0px)
 
-.col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-  flex: 0 0 auto !important
-  width: 58.33333333% !important
-.banner-principal__img 
-  padding-bottom: 0 !important;
-//.banner-principal__row .banner-principal__img 
-//    width: 33%;
-    
+//- El scaffold fuerza el texto del hero a blanco. Aqui el panel es verde claro y el XD
+//- escribe el titulo y la descripcion en #12263F (muestreado en el PDF, pag. 1).
 .banner-principal p, .banner-principal h1, .banner-principal h2, .banner-principal h3, .banner-principal h4, .banner-principal h5, .banner-principal h6
-  color: $white !important  
+  color: $color-sistema-texto !important
 
 .boton *, .boton--sm *,
 .barra-avance__boton--regresar span
@@ -39,8 +65,15 @@
 .banner-interno__titulo h3, .banner-interno__titulo h4, 
 .banner-interno__titulo h5, .banner-interno__titulo h6
   color: $color-sistema-texto !important  
+//- El numeral del tema va OSCURO sobre el badge naranja: muestreado en el PDF (pag. 3,
+//- badge #FEB241 con el glifo #12263F, sin un solo pixel blanco). El scaffold lo fuerza a blanco.
 .titulo-principal.color-acento-contenido .titulo-principal__numero span
-  color: $white !important
+  color: $color-sistema-texto !important
+
+//- El kit reutiliza el fondo del hero para la cabecera de seccion; el XD dibuja una banda
+//- propia de 1600x220 en cada tema (`Enmascarar grupo 1187786`).
+.banner-interno__fondo
+  background-image: url(../assets/curso/banner-interno.png) !important
 figcaption 
     font-weight: normal !important
 
