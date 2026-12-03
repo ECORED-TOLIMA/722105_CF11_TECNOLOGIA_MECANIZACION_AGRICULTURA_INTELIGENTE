@@ -84,6 +84,34 @@ figcaption
 /**************************************************************/
 /***CUSTOM STYLES***/
 /**************************************************************/
+
+//- El cuerpo de un `.cajon` es la VARIABLE CLARA del color de su pestaña, la que la hoja de
+//- paleta del XD escribe al lado de cada swatch; el kit lo calcula con `color.adjust` y da
+//- un tono parecido que no es el del diseño. Y la pestaña del XD mide 25x9, no 25x10.
+.cajon
+  &:before
+    height: 9px
+  &.color-primario
+    background-color: $color-primario-vc
+  &.color-secundario
+    background-color: $color-secundario-vc
+  &.color-acento-contenido
+    background-color: $color-acento-contenido-vc
+  &.color-acento-botones
+    background-color: $color-acento-botones-vc
+
+//- Bloques de color planos. Una clase por PAR (relleno, radio) leído del rect del XD.
+.bg-1
+  background-color: $color-acento-contenido-v //- #FFC96D
+
+//- Radios sueltos: el `r` sale del rect del XD, no se redondea a granel.
+.r-10
+  border-radius: 10px
+.r-18
+  border-radius: 18px
+.r-20
+  border-radius: 20px
+
 .p-full-width
   padding: 3rem 3.5rem!important;
 .bg-full-width
