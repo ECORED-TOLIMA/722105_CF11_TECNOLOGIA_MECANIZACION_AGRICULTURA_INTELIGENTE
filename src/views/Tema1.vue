@@ -267,7 +267,7 @@
 
     .row.g-0.mt-5(data-aos="fade-down")
       .col-lg-5
-        figure.h-100
+        figure.h-100.mb-0
           img(src="@/assets/curso/temas/t1/foto-5.png").w-100.h-100.object-fit-cover
       .col-lg-7
         .bg-2.p-4.h-100
@@ -389,7 +389,7 @@
 
     .row.g-0.mt-4(data-aos="fade-down")
       .col-lg-4
-        figure.h-100
+        figure.h-100.mb-0
           img(src="@/assets/curso/temas/t1/panel-1.svg").w-100.h-100.object-fit-cover
       .col-lg-8
         .bg-3.p-4.h-100
@@ -467,7 +467,7 @@
 
     .row.justify-content-center.g-0.mt-4(data-aos="fade-down")
       .col-lg-4
-        figure.h-100
+        figure.h-100.mb-0
           img(src="@/assets/curso/temas/t1/foto-9.png").w-100.h-100.object-fit-cover
       .col-lg-6
         .bg-4.p-4.h-100

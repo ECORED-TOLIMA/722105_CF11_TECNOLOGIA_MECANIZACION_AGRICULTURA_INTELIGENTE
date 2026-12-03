@@ -247,7 +247,8 @@ figcaption
     background-color: $white
 
 //- Tabla 1: ocho columnas. El XD deja los `th` a 11 px del divisor, no a 20.
-.tabla-a.tabla--8col
+.tabla-a.tabla--8col,
+.tabla-a.tabla--6col
   th
     padding: 14px 10px
   td
@@ -313,6 +314,68 @@ figcaption
 
 
 
+
+//- ===========================================================================
+//- TEMA 2
+//- ===========================================================================
+//- Bandas decorativas a sangre. El PNG sale del grupo del XD (1328x558 y 1328x446) y el
+//- `margin-inline` negativo de `.bg-full-width` lo saca de la tarjeta de contenido.
+.bg-banda-1
+  background-image: url(../assets/curso/temas/t2/banda-1.png)
+.bg-banda-2
+  background-image: url(../assets/curso/temas/t2/banda-2.png)
+
+//- `PasosB` del 2.1. El activo lo pinta el modificador `.color-acento-botones` del kit
+//- (#982C03). El XD cambia dos cosas más: el paso cumplido va en #E8CB91 con el visto
+//- oscuro (el kit usa su verde de sistema) y los dos botones son círculos #982C03 con el
+//- chevron blanco. El hilo entre pasos es #9D9D9D de 2 px.
+.pasos-b--cf11
+  .pasos-b__header__item--before
+    .pasos-b__header__item__line-container
+      &:before, &:after
+        background-color: $color-secundario
+    .pasos-b__header__item__dot
+      border-color: $color-secundario
+      background-color: $color-secundario
+      i
+        color: $color-sistema-texto
+  .pasos-b__header__item--active
+    .pasos-b__header__item__line-container
+      &:before
+        background-color: $color-secundario
+  //- El XD no rotula los pasos bajo el punto: sólo el número. El título sigue en el
+  //- marcado (lo necesita el componente) pero no se pinta.
+  .pasos-b__header__item__tittle
+    display: none
+  .pasos-b__header__btn--left,
+  .pasos-b__header__btn--right
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+    i
+      color: $white
+
+//- El punto de `ImagenInfografica`: el kit lo trae al 2,5 % y el XD lo dibuja de 78 px
+//- sobre una imagen de 961, o sea al 8,1 %.
+.img-infografica__item,
+.img-infografica-b__item
+  width: 8.1%
+
+//- Tabla 4: seis columnas. Divisores medidos en el PDF (pág. 4, cuerpo y=6370..6700) en
+//- x = 279, 534, 790, 954 y 1189 sobre un bloque de 186..1414.
+.tabla-a.tabla--6col
+  th, td
+    &:nth-child(1)
+      width: 7.57%
+    &:nth-child(2)
+      width: 20.77%
+    &:nth-child(3)
+      width: 20.85%
+    &:nth-child(4)
+      width: 13.36%
+    &:nth-child(5)
+      width: 19.14%
+    &:nth-child(6)
+      width: 18.32%
 
 /**************************************************************/
 /*Media Queries*/  
