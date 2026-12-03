@@ -103,6 +103,25 @@ figcaption
 //- Bloques de color planos. Una clase por PAR (relleno, radio) leído del rect del XD.
 .bg-1
   background-color: $color-acento-contenido-v //- #FFC96D
+.bg-2
+  background-color: $color-primario-v         //- #C2F6A0
+.bg-3
+  background-color: $color-primario-vc        //- #EEFFDB
+.bg-4
+  background-color: $color-secundario-vc      //- #F8EDD3
+.bg-7
+  background-color: $color-secundario-v       //- #E9D2A7
+.bg-8
+  background-color: $color-terciario          //- #FFA698
+//- Las dos barras de rótulo y el bloque «Para reflexionar» van sobre el verde oscuro, con
+//- el texto en blanco (muestreado en el PDF, pág. 3).
+.bg-5
+  background-color: $color-primario-vo        //- #1A5307
+  color: $white
+  p, b, strong, h1, h2, h3, h4, h5, h6
+    color: $white
+.bg-6
+  background-color: $color-acento-contenido   //- #FEB241
 
 //- Radios sueltos: el `r` sale del rect del XD, no se redondea a granel.
 .r-10
@@ -111,6 +130,169 @@ figcaption
   border-radius: 18px
 .r-20
   border-radius: 20px
+
+//- El panel que abre cada tema es `.bloque-texto-g` del kit sobre el verde oscuro de la
+//- paleta (#1A5307), que no es ninguno de los cuatro colores con modificador.
+.bloque-texto-g--oscuro
+  background-color: $color-primario-vo
+
+//- Fila de tarjetas pegadas: el XD redondea sólo las esquinas EXTERIORES, a 20
+//- (`r=[20,0,0,20]` en la primera y su simétrica en la última).
+.tarjeta--container
+  overflow: hidden
+  border-radius: 20px
+
+//- Píldora de tercer nivel. No existe en el kit: se mide del XD (pág. 3, y=5085). Círculo
+//- de 50 #1A5307 que arranca en el borde del contenido (x=186) y barra #FFC96D de 683x50
+//- desde x=211 con las esquinas DERECHAS a 30; el icono blanco mide 28x23.
+.titulo-tercer-nivel
+  display: flex
+  align-items: center
+  margin-bottom: 24px
+  &__icono
+    width: 50px
+    height: 50px
+    border-radius: 50%
+    background-color: $color-primario-vo
+    display: flex
+    align-items: center
+    justify-content: center
+    flex: 0 0 auto
+    position: relative
+    z-index: 1
+    img
+      width: 28px
+  &__texto
+    background-color: $color-acento-contenido-v
+    border-radius: 0 30px 30px 0
+    min-height: 50px
+    display: flex
+    align-items: center
+    padding: 6px 30px 6px 40px
+    margin-left: -25px
+    h3
+      margin-bottom: 0
+
+//- `AcordionA` del 1.1: el kit deja las tarjetas blancas y el botón gris; el XD pinta la
+//- abierta #F8EDD3 y las cerradas #E8D5D5, las dos con radio 20, y el botón en un círculo
+//- #982C03 con el chevron blanco.
+.acordion--cf11
+  .tarjeta
+    background-color: $color-acento-botones-vc
+    border-radius: 20px
+    &.acordion__activo
+      background-color: $color-secundario-vc
+  .acordion__accion__btn--a,
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    i
+      color: $white
+
+//- El del 1.6 es el mismo juego de colores con radio 10 (rects de 1228x86).
+.acordion--cf11-b
+  @extend .acordion--cf11
+  .tarjeta
+    border-radius: 10px
+
+//- El kit separa los `li` 10 px; el XD los deja a la interlínea, sin separación.
+.lista-ul--compacta
+  li
+    margin-bottom: 0
+
+//- Viñeta de imagen: el XD dibuja un brote de 14x14 en lugar del glifo del kit.
+.vineta-img
+  width: 15px
+  margin-right: 7px
+  position: relative
+  top: 4px
+  display: inline-block
+
+//- Bloque «Para reflexionar»: 1020x152 #1A5307 con un cuadro de 84x153 #A0E57E a la
+//- izquierda, que es el que lleva el icono (pág. 3, y=12014).
+.bloque-reflexion
+  display: flex
+  align-items: stretch
+  &__icono
+    flex: 0 0 84px
+    background-color: $color-primario
+    display: flex
+    align-items: center
+    justify-content: center
+    figure
+      margin: 0
+  &__texto
+    flex: 1 1 auto
+
+//- TABLAS. El kit deja el `thead` en su gris; el XD pinta el encabezado #FFE8CE con una
+//- barra superior de 5 px #FEB241, las filas impares #F6F6F6 y los divisores #AFAFAF sólo
+//- en el cuerpo.
+.tabla-a.tabla--cf11
+  thead
+    border-top: solid 5px $color-acento-contenido
+    background-color: $color-acento-contenido-vc
+    color: $color-sistema-texto
+  th
+    border: none
+    padding: 14px 20px
+    text-align: center
+  td
+    border: none
+    border-right: solid 1px #AFAFAF
+    padding: 17px 20px
+    &:last-child
+      border-right: none
+  tbody tr:nth-child(odd)
+    background-color: $color-sistema-h
+  tbody tr:nth-child(even)
+    background-color: $white
+
+//- Tabla 1: ocho columnas. El XD deja los `th` a 11 px del divisor, no a 20.
+.tabla-a.tabla--8col
+  th
+    padding: 14px 10px
+  td
+    padding: 17px 10px
+
+//- Tabla 1: ocho columnas. Divisores medidos en el PDF (pág. 3, cuerpo y=3379..3730) en
+//- x = 279, 374, 515, 748, 933, 1096 y 1206 sobre un bloque de 186..1414.
+.tabla-a.tabla--8col
+  th, td
+    &:nth-child(1)
+      width: 7.57%
+    &:nth-child(2)
+      width: 7.74%
+    &:nth-child(3)
+      width: 11.48%
+    &:nth-child(4)
+      width: 18.97%
+    &:nth-child(5)
+      width: 15.07%
+    &:nth-child(6)
+      width: 13.27%
+    &:nth-child(7)
+      width: 8.96%
+    &:nth-child(8)
+      width: 16.94%
+
+//- Tabla 2: tres columnas, divisores en x = 394 y 867.
+.tabla-a.tabla--3col-a
+  th, td
+    &:nth-child(1)
+      width: 16.94%
+    &:nth-child(2)
+      width: 38.52%
+    &:nth-child(3)
+      width: 44.54%
+
+//- Tabla 3: tres columnas con otro reparto, divisores en x = 430 y 855.
+.tabla-a.tabla--3col-b
+  th, td
+    &:nth-child(1)
+      width: 19.87%
+    &:nth-child(2)
+      width: 34.61%
+    &:nth-child(3)
+      width: 45.52%
 
 .p-full-width
   padding: 3rem 3.5rem!important;
