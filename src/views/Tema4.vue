@@ -128,7 +128,7 @@
 
     .row.align-items-start.mt-4(data-aos="fade-down")
       .col-lg-8.mb-4.mb-lg-0
-        LineaTiempoD.linea-tiempo-d--cf11.linea-bold
+        LineaTiempoD.linea-tiempo-d--cf11
           .row(numero="1" titulo="Importar y ubicar los puntos")
             .col-12
               p.mb-0 Se identifican los campos de coordenadas, cota y código. Se asigna a la capa el sistema en el que se registraron las coordenadas y se comprueba la posición de puntos conocidos. Si la entrega requiere otro sistema, se reproyecta una vez identificado el de origen. Por ejemplo, MAGNA-SIRGAS / Origen-Nacional corresponde al código EPSG:9377.

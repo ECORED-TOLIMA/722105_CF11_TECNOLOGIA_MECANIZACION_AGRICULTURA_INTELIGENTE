@@ -491,6 +491,74 @@ figcaption
     .slyder-d__img
       width: 100%
 
+
+//- ===========================================================================
+//- TEMA 5
+//- ===========================================================================
+//- Tabla 9: tres columnas, divisores medidos en el PDF (pág. 7) en x = 454 y 903.
+.tabla-a.tabla--3col-e
+  th, td
+    &:nth-child(1)
+      width: 21.82%
+    &:nth-child(2)
+      width: 36.56%
+    &:nth-child(3)
+      width: 41.61%
+
+//- Tabla 10: cuatro columnas, divisores en x = 377, 752 y 1071.
+.tabla-a.tabla--4col
+  th
+    padding: 14px 10px
+  td
+    padding: 17px 10px
+    &:nth-child(1)
+      width: 15.55%
+    &:nth-child(2)
+      width: 30.54%
+    &:nth-child(3)
+      width: 25.98%
+    &:nth-child(4)
+      width: 27.93%
+  th
+    &:nth-child(1)
+      width: 15.55%
+    &:nth-child(2)
+      width: 30.54%
+    &:nth-child(3)
+      width: 25.98%
+    &:nth-child(4)
+      width: 27.93%
+
+//- Las tres tarjetas del 5.1 son el `:hover` que dibuja el XD: dos en #E8D5D5 y la tercera
+//- en #FFE8CE, con el aro del icono de #982C03 a #FEB241. Se usa `.tarjeta--boton` del kit
+//- con un modificador propio; los dos iconos van apilados y se cruzan con `opacity`.
+.tarjeta--boton-cf11
+  background-color: $color-acento-botones-vc
+  transition: background-color 0.3s ease-in-out
+  &__iconos
+    position: relative
+    width: 116px
+    height: 116px
+    margin: 0
+  &__icono
+    position: absolute
+    top: 0
+    left: 0
+    width: 116px
+    transition: opacity 0.3s ease-in-out
+    &--hover
+      opacity: 0
+  &:hover
+    background-color: $color-acento-contenido-vc
+    .tarjeta--boton-cf11__icono
+      opacity: 0
+      &--hover
+        opacity: 1
+
+//- Dentro de una `.tarjeta-avatar` la tarjeta interior no lleva fondo propio: el color lo
+//- pone la columna pegada de `.tarjeta--container`.
+.bg-transparente
+  background-color: transparent
 /**************************************************************/
 /*Media Queries*/  
 /**************************************************************/
