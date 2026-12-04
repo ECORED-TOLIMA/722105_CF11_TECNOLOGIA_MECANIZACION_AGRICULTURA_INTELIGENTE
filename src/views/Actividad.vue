@@ -1,13 +1,11 @@
 <template lang="pug">
-  .curso-main-container.pb-3
-    BannerInterno(icono="far fa-question-circle" titulo="Actividad didáctica")
-    .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-      // Para cuestionario usar: <ActividadController :cuestionario="cuestionario"/>
-      // Para parrafo usar: <ActividadController :parrafo="parrafo"/>
-      #Actividad                
-      <ActividadController :cuestionario="cuestionario"/>
-  
-  </template>
+.curso-main-container.pb-3
+  BannerInterno(icono="far fa-question-circle" titulo="Actividad didáctica")
+  .container.tarjeta.tarjeta--blanca.p-4.p-md-5.mb-5
+    #Actividad
+    ActividadController(:cuestionario="cuestionario")
+
+</template>
 
 <script>
 import ActividadController from '@ecored-sena/boulder-kit/plugin/components/actividad/ActividadController.vue'
@@ -19,489 +17,702 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'El terreno en datos: decisiones para el trabajo agrícola.',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b>Objetivo:</b> validar los resultados de un levantamiento topográfico de terrenos agrícolas mediante el contraste de los datos procesados con los requerimientos técnicos y la normativa aplicable, como base para las acciones de mejora.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
-      titulo_reprobado: 'VUELVA A INTENTARLO.',
+      titulo_reprobado: 'VUELVE A INTENTARLO',
+      mensaje_final_aprobado:
+        'Ha superado la actividad y demuestra sólidos conocimientos sobre el componente formativo.',
+      mensaje_final_reprobado:
+        'No ha superado la actividad. Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una cuadrilla consulta una ortoimagen de una campaña anterior para identificar los accesos al lote. ¿Cómo se clasifica esa información en el levantamiento actual?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Dato primario de medición directa.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
+              texto: 'Registro de control del instrumento.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
+              texto: 'Dato secundario de una fuente existente.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Resultado del ajuste de coordenadas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            'Un técnico necesita compartir observaciones satelitales para que otra persona pueda reprocesar una sesión GNSS. ¿Qué formato corresponde a ese propósito?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
+              texto: 'RINEX.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'DXF.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'GeoTIFF.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'GeoPackage.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            'Durante la revisión de un archivo de puntos, se confirma que dos códigos se intercambiaron. ¿Qué acción conserva la trazabilidad del cambio?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto:
+                'Se corrigen los códigos en el archivo original y se guarda una nueva exportación.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+                'Se cambian los códigos en el plano y se conserva la lista de puntos sin corregir.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto:
+                'Se eliminan los puntos dudosos y se genera el plano con los registros restantes.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
+              texto:
+                'Se conserva el original y se documenta la corrección en una copia de trabajo.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            'En una nivelación, el punto de cambio PC-1 se observa desde dos estaciones consecutivas. ¿Cómo se registran esas observaciones?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto:
+                'Se toma una vista atrás desde la primera estación y una vista adelante desde la segunda.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
+              texto:
+                'Se toma una vista adelante desde la primera estación y una vista atrás desde la segunda.',
               esCorrecta: true,
             },
             {
+              id: 'c',
+              texto:
+                'Se toma una vista intermedia desde la primera estación y una vista adelante desde la segunda.',
+              esCorrecta: false,
+            },
+            {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto:
+                'Se toman dos vistas intermedias, una desde cada estación.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            'La cota de un canal baja de 100,42 m en el punto A a 100,12 m en el punto B. La distancia horizontal es de 30 m. ¿Cuál es la pendiente en el sentido de A hacia B?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'A. +1,00 %',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'B. −1,00 %',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'C. −0,10 %',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'D. +0,10 %',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'Dos puntos están separados 20 m en horizontal. La cota de A es 99,60 m y la de B es 100,40 m. Según una interpolación lineal, ¿a qué distancia de A se ubica la cota de 99,80 m?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'A. A 10 m',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
+              texto: 'B. A 15 m',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'C. A 20 m',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
+              texto: 'D. A 5 m',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'La cota de diseño en el centroide de un lote es 100,00 m. La superficie proyectada desciende 0,10 % hacia el sur. ¿Qué cota corresponde a un punto ubicado 40 m al sur del centroide?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
+              texto: 'A. 99,96 m',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto: 'B. 100,04 m',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
+              texto: 'C. 99,60 m',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'D. 100,40 m',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            'En una celda de 400 m², el terreno natural está en promedio 0,15 m por encima de la superficie de diseño y toda la celda corresponde a corte. ¿Cuál es el volumen estimado?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: '60 m³ de relleno.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: '6 m³ de corte.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
+              texto: '60 m³ de corte.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto: '6 m³ de relleno.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'El equipo necesita distinguir en un lote los sectores con pendientes menores de 3 %, de 3 % a menos de 7 % y de 7 % o más. ¿Qué producto representa directamente esa información?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Un plano planimétrico de linderos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Un inventario de puntos de control.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Un perfil longitudinal del drenaje.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Un mapa temático de pendientes.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Se reduce proporcionalmente una copia impresa de un plano junto con su barra de escala. ¿Qué elemento permite medir una distancia en la copia reducida?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'La escala numérica de la impresión original.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'La equidistancia entre las curvas de nivel.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La escala gráfica de la copia reducida.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La flecha que indica la orientación del norte.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            'Dos copias del mismo plano muestran trazados distintos para un drenaje. ¿Qué debe comprobar la cuadrilla en el rótulo y en el registro de entrega antes del replanteo?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'El tamaño del papel y la escala de impresión.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'El número de hoja y la revisión aprobada.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'La fecha de impresión y el tipo de archivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La orientación del dibujo y la longitud del eje.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            'Para analizar el escurrimiento sobre el suelo de un lote con árboles y construcciones, ¿qué representación permite examinar el relieve del terreno sin incorporar la altura de esos elementos?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El modelo digital del terreno.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'El modelo digital de superficie.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La ortoimagen del sector.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'El plano de cobertura vegetal.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 13,
+          texto:
+            'Una vez comprobadas las cotas, un técnico necesita dibujar el eje y las secciones de un canal con sus dimensiones de diseño. ¿Qué tipo de software corresponde principalmente a esa tarea?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Diseño asistido por computador.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Captura móvil de observaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Posprocesamiento de observaciones GNSS.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Procesamiento fotogramétrico de imágenes.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Al importar un CSV en un sistema de información geográfica, los puntos aparecen desplazados con respecto al lindero. ¿Qué se debe comprobar primero?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'La escala de impresión y el tamaño de la hoja.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'La resolución del modelo y el intervalo de curvas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'El orden de las columnas y el sistema de coordenadas de origen.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto:
+                'El estilo de los puntos y el orden de las capas en la pantalla.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Un programa genera un mapa de pendientes en grados y el proyecto clasifica las pendientes en porcentaje. ¿Qué acción permite aplicar correctamente los rangos del proyecto?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Se cambian las etiquetas de la leyenda a porcentaje.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Se convierten los valores de pendiente a porcentaje.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Se reproyecta el mapa a un sistema en metros.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Se ajusta la resolución de las celdas del modelo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 16,
+          texto:
+            'Una cuadrilla debe registrar observaciones en un lote con señal intermitente. ¿Cómo se prepara el proyecto para que la captura pueda continuar en campo?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Se comparte un enlace y se mantienen los mapas en el servidor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Se exporta un PDF y se conserva el formulario en línea.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Se cargan los mapas en la nube y se activa la sincronización.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Se descargan el proyecto y los mapas para trabajar sin conexión.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 17,
+          texto:
+            'Se comprueba que una cinta tiene una longitud efectiva mayor que la indicada. En condiciones comparables, esa diferencia afecta las distancias medidas en un mismo sentido. ¿Qué tipo de error se identifica?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Error aleatorio de observación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Equivocación en la transcripción.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Error sistemático de origen instrumental.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Equivocación en la identificación del punto.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 18,
+          texto:
+            'Tres mediciones de una cota están muy próximas entre sí, pero todas quedan alrededor de 30 mm por encima de la referencia conocida. ¿Qué indica la serie?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Alta dispersión y diferencias pequeñas frente a la referencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Alta dispersión y diferencias en ambos sentidos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Baja dispersión y coincidencia con la cota de referencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Baja dispersión y desplazamiento respecto a la referencia.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 19,
+          texto:
+            'En la instalación de una alcantarilla, la cuadrilla debe ubicar el eje en planta y marcar las cotas del fondo en la entrada y en la salida. ¿Qué tipo de replanteo corresponde?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Replanteo combinado.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Replanteo planimétrico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Replanteo altimétrico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Replanteo por alineación horizontal.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-      ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
-      mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
-          id: 2,
+          id: 20,
           texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
+            'El informe registra un cierre fuera de tolerancia. La cuadrilla identifica la causa y aplica una acción correctiva. ¿Qué evidencia permite cerrar el hallazgo?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'La actualización del informe con la fecha de la intervención.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'La comprobación de que el nuevo cierre cumple la tolerancia.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'La confirmación de que se utilizó el mismo equipo de campo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'El registro del responsable y de las horas de trabajo adicional.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la comprensión de los criterios técnicos que permiten interpretar los datos del levantamiento topográfico agrícola, comprobar la calidad de sus resultados y orientar acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
       ],
     },
   }),
 }
 </script>
+
+<style lang="sass"></style>
