@@ -233,7 +233,7 @@
 
     PasosA.color-primario.mt-4(tipo="n")
       .row.align-items-center
-        .col-md.mb-4.mb-md-0
+        .col-md-8.mb-4.mb-md-0
           p.mb-2
             b 2018 — Publicación de RINEX 3.04
           p.mb-0 Esta versión sirve como referencia para identificar archivos históricos de la serie 3. Si una cuadrilla recibe observaciones de una campaña anterior, puede consultar la versión en el encabezado antes de importarlas al programa de procesamiento.
@@ -244,12 +244,12 @@
         .col-md-auto.mb-4.mb-md-0
           figure
             img(src="@/assets/curso/temas/t1/icono-t1.svg" style="width: 129px")
-        .col-md
+        .col-md-8
           p.mb-2
             b 2020 — Publicación de RINEX 3.05
           p.mb-0 La revisión incorporó cambios en la descripción de señales y observaciones, entre ellas las de BeiDou y GLONASS. Al recuperar datos de un equipo que observó varias constelaciones, interesa comprobar qué señales se registraron y cuáles puede leer el programa.
       .row.align-items-center
-        .col-md.mb-4.mb-md-0
+        .col-md-8.mb-4.mb-md-0
           p.mb-2
             b 2021 — Paso a RINEX 4.00
           p.mb-0 Esta versión reorganizó los archivos de navegación para admitir nuevos tipos de mensajes de las constelaciones GNSS. En un posprocesamiento, distinguir los archivos de observación de los de navegación ayuda a reunir los insumos que necesita el programa.
@@ -260,7 +260,7 @@
         .col-md-auto.mb-4.mb-md-0
           figure
             img(src="@/assets/curso/temas/t1/icono-t2.svg" style="width: 129px")
-        .col-md
+        .col-md-8
           p.mb-2
             b 2024 — Publicación inicial de RINEX 4.02
           p.mb-0 La actualización incorporó nuevos mensajes de navegación y amplió de forma opcional la resolución con que se registra el tiempo de las observaciones. Antes de trabajar con estos archivos, se verifica que el programa admita la versión y los tipos de datos necesarios.

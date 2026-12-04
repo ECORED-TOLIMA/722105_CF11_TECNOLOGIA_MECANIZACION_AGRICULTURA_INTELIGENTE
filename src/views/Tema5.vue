@@ -377,7 +377,9 @@
         figure
           img(src="@/assets/curso/temas/t5/ilustracion-4.png").w-100
 
-    p.mt-4(data-aos="fade-down") El informe final cierra el ciclo del levantamiento topográfico al documentar cómo se obtuvieron y procesaron las mediciones, qué controles se aplicaron y qué cambios se verificaron. Estos registros permiten recuperar los antecedentes cuando se amplía el levantamiento, se retoma una obra agrícola o se revisan decisiones de diseño y replanteo. Además, las acciones de mejora cuya eficacia se comprobó pueden incorporarse a los procedimientos de campo y de oficina, de modo que los hallazgos de un levantamiento sirvan para mejorar la calidad de los siguientes.
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-10
+        p.mb-0 El informe final cierra el ciclo del levantamiento topográfico al documentar cómo se obtuvieron y procesaron las mediciones, qué controles se aplicaron y qué cambios se verificaron. Estos registros permiten recuperar los antecedentes cuando se amplía el levantamiento, se retoma una obra agrícola o se revisan decisiones de diseño y replanteo. Además, las acciones de mejora cuya eficacia se comprobó pueden incorporarse a los procedimientos de campo y de oficina, de modo que los hallazgos de un levantamiento sirvan para mejorar la calidad de los siguientes.
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
       .col-lg-10

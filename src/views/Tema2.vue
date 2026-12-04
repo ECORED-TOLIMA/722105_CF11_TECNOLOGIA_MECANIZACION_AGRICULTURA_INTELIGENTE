@@ -35,34 +35,34 @@
       .tarjeta.tarjeta--blanca.p-4.p-md-5
         PasosB.color-acento-botones.pasos-b--cf11
           .row.align-items-center(titulo="Calcular el error de cierre")
-            .col-lg-5.mb-4.mb-lg-0
+            .col-lg-6.mb-4.mb-lg-0
               figure
                 img(src="@/assets/curso/temas/t2/foto-pasos.png").w-100
-            .col-lg-7
+            .col-lg-6
               p.mb-2
                 b Calcular el error de cierre
               p.mb-0 Si la cota calculada al regresar a BM-1 es de 100,009 m, se obtiene un error de +0,009 m, equivalente a +9 mm. El signo positivo indica que la cota calculada quedó por encima de la conocida.
           .row.align-items-center(titulo="Comparar el error con la tolerancia")
-            .col-lg-5.mb-4.mb-lg-0
+            .col-lg-6.mb-4.mb-lg-0
               figure
                 img(src="@/assets/curso/temas/t2/foto-pasos-2.png").w-100
-            .col-lg-7
+            .col-lg-6
               p.mb-2
                 b Comparar el error con la tolerancia
               p.mb-0 Si la especificación del ejercicio establece una tolerancia de 12√K mm, donde K es la longitud recorrida en kilómetros, el límite es de 13,1 mm. Como el error absoluto es de 9 mm, el cierre cumple el criterio del ejercicio. Con un error de 18 mm, correspondería revisar la cartera y, si la diferencia persiste, repetir la medición según el procedimiento.
           .row.align-items-center(titulo="Distribuir la corrección")
-            .col-lg-5.mb-4.mb-lg-0
+            .col-lg-6.mb-4.mb-lg-0
               figure
                 img(src="@/assets/curso/temas/t2/foto-pasos-3.png").w-100
-            .col-lg-7
+            .col-lg-6
               p.mb-2
                 b Distribuir la corrección
               p.mb-0 Si el procedimiento permite compensar por número de estaciones y las visuales fueron comparables, se divide la corrección total de −9 mm entre las seis estaciones. La corrección acumulada es de −1,5 mm al término de la primera estación, −3,0 mm al término de la segunda, y así sucesivamente hasta llegar a −9 mm en el cierre. Si el procedimiento exige ponderar por distancia, se utiliza la longitud acumulada.
           .row.align-items-center(titulo="Comprobar y registrar el resultado")
-            .col-lg-5.mb-4.mb-lg-0
+            .col-lg-6.mb-4.mb-lg-0
               figure
                 img(src="@/assets/curso/temas/t2/foto-pasos-4.png").w-100
-            .col-lg-7
+            .col-lg-6
               p.mb-2
                 b Comprobar y registrar el resultado
               p.mb-0 Al aplicar los −9 mm, la cota ajustada de llegada vuelve a 100,000 m. En la cartera se conservan las cotas originales y ajustadas, la tolerancia utilizada y el criterio de reparto. La coincidencia final confirma que se aplicó correctamente la compensación.
