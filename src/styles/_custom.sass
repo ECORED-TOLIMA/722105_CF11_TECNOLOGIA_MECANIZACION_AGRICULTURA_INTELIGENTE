@@ -387,6 +387,110 @@ figcaption
     &:nth-child(3)
       width: 43.32%
 
+
+//- ===========================================================================
+//- TEMA 4
+//- ===========================================================================
+.bg-9
+  background-color: $color-acento-contenido-vc //- #FFE8CE
+.bg-banda-3
+  background-image: url(../assets/curso/temas/t4/banda-1.png)
+
+//- Tabla 7 y 8: tres columnas, divisores medidos en el PDF (pág. 6) en x = 454 y 807.
+.tabla-a.tabla--3col-d
+  th, td
+    &:nth-child(1)
+      width: 21.82%
+    &:nth-child(2)
+      width: 28.75%
+    &:nth-child(3)
+      width: 49.43%
+
+//- Las tres capas del 4.2: imagen con un pie #E8D5D5 y el botón circular #982C03 del XD.
+.tarjeta-capa
+  &__pie
+    background-color: $color-acento-botones-vc
+  &__icono
+    width: 32px
+    height: 32px
+    border-radius: 50%
+    background-color: $color-acento-botones
+    display: flex
+    align-items: center
+    justify-content: center
+    i
+      color: $white
+      font-size: 0.8em
+
+//- `LineaTiempoD` del 4.2: badge de 40x38 y barra de 758, los dos r=5. Cerrados #E8D5D5;
+//- abierto, el badge #982C03 (número blanco) y el panel #F8EDD3.
+.linea-tiempo-d--cf11
+  .linea-tiempo-d__item
+    &__number,
+    &__content
+      background-color: $color-acento-botones-vc
+      border-radius: 5px
+    &.active
+      .linea-tiempo-d__item__number
+        background-color: $color-acento-botones
+        color: $white
+      .linea-tiempo-d__item__content
+        background-color: $color-secundario-vc
+
+//- `SlyderA` del 4.4: los dos botones son círculos de 50 #982C03 con la flecha BLANCA (el
+//- `arrow.svg` del andamio viene en #111e61), el bullet activo va #E8CB91 y los inactivos
+//- #982C03. Medido en el PDF, pág. 6, y=6138..6170.
+.slyder--cf11
+  .slyder-a__btn--sigt,
+  .slyder-a__btn--atrs
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+    background-image: url('../assets/bullets/arrow-blanco.svg')
+    opacity: 1
+  .slyder-a__bullets__item
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+    opacity: 1
+    &--active
+      background-color: $color-secundario
+      border-color: $color-secundario
+
+//- `SlyderD` del 4.1. El kit superpone la tarjeta de texto SOBRE la imagen; el XD las
+//- pone lado a lado dentro del panel #FFE8CE de 1228: la foto ocupa 730 px a la derecha
+//- (59,4 %) y el texto, los 356 de la izquierda. El botón de avance es el cuadrado de 30
+//- #982C03 que dibuja el diseño.
+.slyder-d--cf11
+  .slyder-d__img
+    width: 59.4%
+    margin-left: auto
+    margin-bottom: 0
+  .slyder-d__content
+    top: 0
+    bottom: 0
+    left: 0
+    width: 40.6%
+    display: flex
+    align-items: center
+    .row
+      width: 100%
+      margin: 0
+    .col-md-8,
+    .col-lg-6
+      flex: 0 0 auto
+      width: 100%
+    @media (max-width: $bp-max-sm)
+      width: 100%
+  .slyder-d__content__card
+    background-color: transparent
+  .slyder__btn
+    background-color: $color-acento-botones
+    border-radius: 0
+    i
+      color: $white
+  @media (max-width: $bp-max-sm)
+    .slyder-d__img
+      width: 100%
+
 /**************************************************************/
 /*Media Queries*/  
 /**************************************************************/

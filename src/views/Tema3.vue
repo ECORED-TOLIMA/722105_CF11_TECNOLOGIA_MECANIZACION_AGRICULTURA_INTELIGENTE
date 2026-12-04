@@ -191,18 +191,27 @@
         .col-lg-6
           figure
             img(src="@/assets/curso/temas/t3/foto-2.png").w-100
-      .row(titulo="Escala gráfica")
-        .col-12
+      .row.align-items-center(titulo="Escala gráfica")
+        .col-lg-6.mb-4.mb-lg-0
           p La escala gráfica es una barra dividida en segmentos que representan distancias en el terreno. Para usarla, se toma con una regla o una tira de papel la separación entre dos puntos del plano y se compara con la barra. Si el dibujo y la barra se amplían o reducen juntos de manera proporcional, la relación entre ambos se conserva y la barra sigue sirviendo para medir.
           p.mb-0 Por ejemplo, la cuadrilla recibe una copia reducida del plano en la que todavía aparece impresa la escala 1:2.000. Para estimar la distancia entre el acceso y una compuerta, compara la separación entre ambos puntos con la barra gráfica. Si esa separación coincide con el tramo de 0 a 50 m de la barra, la distancia horizontal es de 50 m.
-      .row(titulo="Simbología")
-        .col-12
+        .col-lg-6
+          figure
+            img(src="@/assets/curso/temas/t3/foto-4.png").w-100
+      .row.align-items-center(titulo="Simbología")
+        .col-lg-6.mb-4.mb-lg-0
           p La simbología reúne los signos que representan los elementos del terreno. Los puntos suelen identificar ubicaciones precisas, las líneas muestran recorridos y las tramas distinguen zonas con una característica común. La leyenda permite saber qué significa cada signo en el plano que se está consultando.
           p.mb-0 Por ejemplo, en un plano de nivelación, un círculo puede identificar un mojón, una línea puede marcar el eje de un drenaje y una trama diagonal puede señalar una zona de relleno. Si la cuadrilla necesita verificar la cota del mojón, consulta la leyenda para identificar su símbolo y luego busca el código que lo distingue de los demás puntos de control.
-      .row(titulo="Convenciones")
-        .col-12
+        .col-lg-6
+          figure
+            img(src="@/assets/curso/temas/t3/foto-5.png").w-100
+      .row.align-items-center(titulo="Convenciones")
+        .col-lg-6.mb-4.mb-lg-0
           p Las convenciones establecen cómo se utilizan los símbolos, los trazos y los rótulos en las distintas hojas de un proyecto. Su aplicación uniforme permite reconocer un elemento, aunque aparezca en planos diferentes, como el plano general del lote y el detalle de una obra. La leyenda deja explícito el significado asignado a cada trazo.
           p.mb-0 Por ejemplo, un proyecto puede establecer que una línea continua representa un canal existente y una línea discontinua representa uno proyectado. Si ambas se conservan en el plano general y en las hojas de detalle, la cuadrilla puede identificar qué tramo debe localizar en campo y cuál debe replantear. La diferencia de trazo también se mantiene visible en una impresión en blanco y negro.
+        .col-lg-6
+          figure
+            img(src="@/assets/curso/temas/t3/foto-6.png").w-100
 
     separador
 

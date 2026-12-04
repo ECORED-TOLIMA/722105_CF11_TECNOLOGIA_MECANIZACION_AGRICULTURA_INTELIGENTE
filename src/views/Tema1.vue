@@ -374,18 +374,27 @@
         .col-lg-6
           figure
             img(src="@/assets/curso/temas/t1/foto-10.png").w-100
-      .row(titulo="Cálculo de superficies a partir de los linderos")
-        .col-12
+      .row.align-items-center(titulo="Cálculo de superficies a partir de los linderos")
+        .col-lg-6.mb-4.mb-lg-0
           p Para calcular la superficie de un lote se utilizan las coordenadas de los puntos que forman su contorno. Los vértices se organizan en el orden en que se recorre el lindero y se verifica que el polígono esté cerrado. Si el lote tiene una forma irregular, este procedimiento permite incluir los cambios de dirección que delimitan el área.
           p.mb-0 La superficie obtenida puede utilizarse para planear la siembra o distribuir las labores de campo. Si dentro del lote hay caminos, canales u otras zonas que el proyecto define como no cultivables, se delimitan y se descuentan para estimar el área disponible. Así se puede explicar de dónde proviene la diferencia entre el área total y la superficie destinada a la siembra.
-      .row(titulo="Cálculo de pendientes y elaboración de perfiles")
-        .col-12
+        .col-lg-6
+          figure
+            img(src="@/assets/curso/temas/t1/foto-11.png").w-100
+      .row.align-items-center(titulo="Cálculo de pendientes y elaboración de perfiles")
+        .col-lg-6.mb-4.mb-lg-0
           p La pendiente se calcula a partir del desnivel entre dos puntos y de la distancia horizontal que los separa. Cuando se dispone de varias cotas a lo largo de un eje, se puede elaborar un perfil longitudinal. En este se representan las cotas en función de la distancia acumulada para observar cómo cambia la altura del terreno a lo largo del recorrido.
           p.mb-0 En una acequia, el perfil permite revisar si el fondo desciende hacia la salida o si hay un tramo con contrapendiente. Si aparece un cambio abrupto, se comprueba que las cotas correspondan al fondo y estén expresadas respecto a la misma referencia vertical. Cuando el registro deja dudas, se revisa el croquis o se verifica el punto en campo.
-      .row(titulo="Estimación de volúmenes de corte y relleno")
-        .col-12
+        .col-lg-6
+          figure
+            img(src="@/assets/curso/temas/t1/foto-12.png").w-100
+      .row.align-items-center(titulo="Estimación de volúmenes de corte y relleno")
+        .col-lg-6.mb-4.mb-lg-0
           p Para estimar el movimiento de tierra se compara la cota del terreno natural con la cota de diseño en los puntos o las secciones del área de trabajo. Donde el terreno está por encima de la superficie proyectada se requiere un corte. Donde queda por debajo se requiere un relleno. Estas diferencias se combinan con las áreas o las secciones correspondientes para estimar los volúmenes.
           p.mb-0 Los volúmenes de corte y relleno se calculan por separado, pues cada uno representa una labor distinta. Con esos resultados se puede estimar cuánto material debe retirarse o colocarse y comparar alternativas de nivelación. Antes de utilizar las cantidades para programar el trabajo, se comprueba que las superficies correspondan al mismo sector y a la versión de diseño aprobada.
+        .col-lg-6
+          figure
+            img(src="@/assets/curso/temas/t1/foto-13.png").w-100
 
     .row.g-0.mt-4(data-aos="fade-down")
       .col-lg-4
