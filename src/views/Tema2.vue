@@ -119,14 +119,16 @@
             .tarjeta.color-primario.p-3(x="67.6%" y="55.2%" numero="+")
               .h5.mb-2 Pendiente
               p.mb-0 Expresa cuánto sube o baja el terreno con respecto a una distancia horizontal. Para calcularla en porcentaje, se divide el desnivel entre la distancia horizontal y se multiplica por 100. Por ejemplo, si al avanzar 60 m hacia el sur la cota disminuye 0,60 m, la pendiente en ese sentido es de −1 %. El signo negativo indica descenso en el sentido del recorrido.
+          //- En movil el XD no usa la imagen interactiva: pone la foto con los dos
+          //- marcadores dibujados y el texto debajo (pasteboard, al lado del artboard Tema-1).
           figure.d-md-none
-            img(src="@/assets/curso/temas/t2/infografia-1.png").w-100
+            img(src="@/assets/curso/temas/t2/infografia-1-movil.png").w-100
           .d-md-none.mt-4
             p.mb-2
-              b Centroide
+              b 1. Centroide
             p Es el centro geométrico del área del lote. En un terreno rectangular coincide con la intersección de sus diagonales. En un lote de contorno irregular, se calcula a partir de la geometría del polígono. El promedio de las coordenadas de los puntos medidos puede dar un resultado distinto si las observaciones se concentran en un sector. El centroide puede tomarse como origen para calcular las cotas de diseño hacia distintos lados del lote.
             p.mb-2
-              b Pendiente
+              b 2. Pendiente
             p.mb-0 Expresa cuánto sube o baja el terreno con respecto a una distancia horizontal. Para calcularla en porcentaje, se divide el desnivel entre la distancia horizontal y se multiplica por 100. Por ejemplo, si al avanzar 60 m hacia el sur la cota disminuye 0,60 m, la pendiente en ese sentido es de −1 %. El signo negativo indica descenso en el sentido del recorrido.
 
     .row.justify-content-center.mt-4(data-aos="fade-down")

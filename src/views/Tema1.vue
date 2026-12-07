@@ -342,8 +342,12 @@
         .titulo-sexto.color-acento-contenido
           h5 Figura 1.
           span Del dato de campo a la información procesada
-        figure
+        //- La version movil de la figura (396x1222, en vertical) esta en el pasteboard
+        //- del XD, al lado derecho del artboard Tema-1.
+        figure.d-none.d-md-block
           img(src="@/assets/curso/temas/t1/figura-1.svg" alt="Figura 1 que relaciona cinco etapas del levantamiento topográfico: medir en campo, registrar las observaciones en la cartera y el croquis, descargar y revisar los datos crudos, calcular coordenadas y cotas y ajustar los cierres cuando corresponda, y generar superficies, curvas de nivel y planos. Los productos finales pueden rastrearse hasta la medición original.").w-100
+        figure.d-md-none
+          img(src="@/assets/curso/temas/t1/figura-1-movil.svg" alt="Figura 1 que relaciona cinco etapas del levantamiento topográfico: medir en campo, registrar las observaciones en la cartera y el croquis, descargar y revisar los datos crudos, calcular coordenadas y cotas y ajustar los cierres cuando corresponda, y generar superficies, curvas de nivel y planos. Los productos finales pueden rastrearse hasta la medición original.").w-100
 
     .row.align-items-start.mt-4(data-aos="fade-down")
       .col-lg-5.mb-4.mb-lg-0

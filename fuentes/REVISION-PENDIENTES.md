@@ -97,12 +97,44 @@ o si el diseño olvidó dibujar el texto.
 
 ---
 
-## 8. Figuras sin variante móvil en el `.xd`
+## 8. Variantes móviles: dos sí están en el `.xd`, las otras siete no
 
-El pasteboard **no trae** versiones móviles de las ocho figuras: lo que hay ahí son los
-bocadillos rosas con los textos alternativos y los estados ocultos de los acordeones, los pasos
-y los dos carruseles (todos recuperados y usados). Las figuras se entregan en **SVG**, que
-escala sin pixelar, y el anexo descargable cubre la lectura en pantalla pequeña.
+**Corregido el 2026-12-07.** La primera revisión dijo que el pasteboard no traía ninguna
+variante móvil. Eran dos, y estaban:
+
+- **Figura 1** (Tema 1): `Grupo 1213076`, 396x1222, en vertical, a la derecha del artboard
+  `Tema-1`. Ya va maquetada (`figura-1-movil.svg`, `figure.d-md-none`).
+- **Imagen infográfica del 2.3** (Tema 2): `Grupo 1212444`, 396x970, en el mismo pasillo. En
+  móvil el XD no usa la imagen interactiva: pone la foto **con los dos marcadores dibujados**
+  y el texto numerado debajo. Ya va maquetada (`infografia-1-movil.png` + «1. Centroide» y
+  «2. Pendiente»).
+
+**Las figuras 2 a 8 no tienen variante móvil.** Lo que hay al lado de cada artboard, a 396 px
+de ancho, es el **bloque de anotación del texto alternativo**: el rótulo «tex Alt», el
+bocadillo rosa con el alt, una **miniatura de la figura** y el enlace a su anexo en PDF. La
+miniatura es la figura de escritorio al 38,8 %, no un rediseño:
+
+| figura | nodo del pasteboard | correlación con la de escritorio escalada a 396 |
+|---|---|---|
+| 2 | `Grupo 1212426` | 0,92 |
+| 3 | `Grupo 1212472` | 0,93 |
+| 4 | `Grupo 1212489` | 0,92 |
+| 5 | `Grupo 1212520` | 0,93 |
+| 6 | `Grupo 1212548` | 0,91 |
+| 7 | `Grupo 1212599` | 0,91 |
+| 8 | sin agrupar, en `7839,-3605` | 0,88 |
+
+(Lo que falta para 1,00 es el antialias: la miniatura lleva el texto convertido a curvas y la
+de escritorio usa la tipografía incrustada. La maqueta es la misma.)
+
+Entregarlas como `figura-N-movil.svg` no cambiaría nada en pantalla —un SVG al 38,8 % se ve
+igual que el de escritorio con `w-100`— y sumaría ~180 KB por figura.
+
+**Consecuencia que sí conviene decidir:** a 390 px de ancho esas siete figuras se dibujan con
+los rótulos a ~7 px, la mitad del cuerpo de texto. El curso hermano
+`722105_CF10` sí trae las nueve figuras rediseñadas en vertical (400 px de ancho, 244-1101 de
+alto). **Qué falta:** o el diseñador entrega las versiones móviles de las figuras 2 a 8, o se
+acepta la lectura por el anexo en PDF, que es el que cubre hoy la pantalla pequeña.
 
 ---
 
