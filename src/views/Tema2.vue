@@ -323,7 +323,7 @@
         .bg-5.bloque-reflexion
           .bloque-reflexion__icono
             figure
-              img(src="@/assets/curso/temas/t2/icono-3.svg" style="width: 36px")
+              img(src="@/assets/curso/temas/t2/icono-3.svg" style="width: 85px")
           .bloque-reflexion__texto.p-4
             p
               b Para reflexionar

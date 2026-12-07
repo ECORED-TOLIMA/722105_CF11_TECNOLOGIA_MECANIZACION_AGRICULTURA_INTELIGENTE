@@ -406,7 +406,7 @@
             p.mb-0
               b Ejemplo de cálculo de coordenadas a partir de una distancia y un azimut
           p Desde el punto A, cuyas coordenadas locales son N = 1.000,00 m y E = 1.000,00 m, se observa un punto B del borde de un canal. La distancia horizontal es de 150,00 m y el azimut es de 60°, medido en sentido horario desde el norte de referencia.
-          .tarjeta.tarjeta--blanca.r-20.p-3.mb-3
+          .tarjeta.tarjeta--blanca.r-20.p-3.mb-3.p-4
             .row.align-items-center
               .col-auto
                 figure
@@ -490,7 +490,7 @@
         .bg-5.bloque-reflexion
           .bloque-reflexion__icono
             figure
-              img(src="@/assets/curso/temas/t1/icono-7.svg" style="width: 55px")
+              img(src="@/assets/curso/temas/t1/icono-7.svg" style="width: 85px")
           .bloque-reflexion__texto.p-4
             p
               b Para reflexionar
