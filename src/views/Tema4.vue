@@ -83,46 +83,54 @@
 
     p.mt-4(data-aos="fade-down") Un sistema de información geográfica (SIG) permite organizar, analizar y representar datos asociados a una ubicación. La información se distribuye en capas que pueden consultarse por separado o superponerse para entender cómo se relacionan los elementos de un mismo terreno. Por lo anterior, se muestran las tres capas de un lote agrícola, cada una con una función distinta:
 
-    .row.mt-4(data-aos="fade-down")
-      .col-lg-4.mb-4.mb-lg-0
-        .tarjeta-capa
-          figure
-            img(src="@/assets/curso/temas/t4/capa-1.png").w-100
-          .tarjeta-capa__pie.px-3.py-2
+    //- Las tres capas del 4.2: `crd_hover_txt` (T13 · Tarj1). El XD dibuja la foto de
+    //- 396x303 con una barra de 396x66 (#E8D5D5) encima de su borde inferior, el icono
+    //- de 32x32 (#982C03) y el rótulo en negrilla; el párrafo NO está dibujado en el
+    //- artboard —sale al pasar el cursor— y su texto viene del `_DI.docx`.
+    .row.justify-content-center.cursor-pointer.mt-4(data-aos="fade-down")
+      .col-xl-4.col-lg-7.col-md-9.col-11.mb-4.mb-xl-0
+        .crd_hover_txt(@mouseover="mostrarIndicador = false")
+          .indicador--hover(v-if="mostrarIndicador")
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/temas/t4/capa-1.png")
+          .crd_hover_txt--body
             .row.align-items-center.g-0
               .col-auto.pe-3
-                .tarjeta-capa__icono
+                .crd_hover_txt--icono
                   i.fas.fa-chevron-up
               .col
                 p.mb-0
                   b Límite del lote
-          p.mt-3.mb-0 Es una capa vectorial de tipo polígono. Delimita el terreno y permite identificar el área que se va a analizar.
-      .col-lg-4.mb-4.mb-lg-0
-        .tarjeta-capa
-          figure
-            img(src="@/assets/curso/temas/t4/capa-2.png").w-100
-          .tarjeta-capa__pie.px-3.py-2
+            p.mt-3.mb-0 Es una capa vectorial de tipo polígono. Delimita el terreno y permite identificar el área que se va a analizar.
+      .col-xl-4.col-lg-7.col-md-9.col-11.mb-4.mb-xl-0
+        .crd_hover_txt
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/temas/t4/capa-2.png")
+          .crd_hover_txt--body
             .row.align-items-center.g-0
               .col-auto.pe-3
-                .tarjeta-capa__icono
+                .crd_hover_txt--icono
                   i.fas.fa-chevron-up
               .col
                 p.mb-0
                   b Puntos del levantamiento
-          p.mt-3.mb-0 Es una capa vectorial que ubica los lugares donde se hicieron las mediciones. Cada punto puede incluir su código, sus coordenadas y la cota medida.
-      .col-lg-4
-        .tarjeta-capa
-          figure
-            img(src="@/assets/curso/temas/t4/capa-3.png").w-100
-          .tarjeta-capa__pie.px-3.py-2
+            p.mt-3.mb-0 Es una capa vectorial que ubica los lugares donde se hicieron las mediciones. Cada punto puede incluir su código, sus coordenadas y la cota medida.
+      .col-xl-4.col-lg-7.col-md-9.col-11.mb-4.mb-xl-0
+        .crd_hover_txt
+          .crd_hover_txt--img
+            figure
+              img(src="@/assets/curso/temas/t4/capa-3.png")
+          .crd_hover_txt--body
             .row.align-items-center.g-0
               .col-auto.pe-3
-                .tarjeta-capa__icono
+                .crd_hover_txt--icono
                   i.fas.fa-chevron-up
               .col
                 p.mb-0
                   b Modelo de elevación
-          p.mt-3.mb-0 Es una capa ráster formada por celdas con valores de cota. En este caso, los valores se estiman a partir de los puntos medidos y se representan con colores para mostrar cómo varía la altura dentro del lote.
+            p.mt-3.mb-0 Es una capa ráster formada por celdas con valores de cota. En este caso, los valores se estiman a partir de los puntos medidos y se representan con colores para mostrar cómo varía la altura dentro del lote.
 
     p.mt-4(data-aos="fade-down") El modelo de elevación muestra cómo varía la altura del terreno. A partir de él se puede calcular un mapa de pendientes para reconocer dónde cambia la altura con mayor rapidez. El siguiente procedimiento relaciona cómo hacerlo en QGIS a partir de un archivo CSV con 600 puntos levantados con GNSS RTK en un lote de 24 ha. El proceso comienza con la importación y comprobación de los puntos y termina con la preparación del mapa para orientar una visita de campo:
 
@@ -334,6 +342,7 @@ import sl4 from '@/assets/curso/temas/t4/foto-sl1-4.png'
 export default {
   name: 'Tema4',
   data: () => ({
+    mostrarIndicador: true,
     datosSlyder1: [
       {
         imagen: sl1,

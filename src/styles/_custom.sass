@@ -406,26 +406,6 @@ figcaption
     &:nth-child(3)
       width: 49.43%
 
-//- Las tres capas del 4.2: imagen con un pie #E8D5D5 y el botón circular #982C03 del XD.
-.tarjeta-capa
-  &__pie
-    background-color: $color-acento-botones-vc
-    //- la barra del XD mide 396x66
-    min-height: 66px
-    display: flex
-    align-items: center
-  &__icono
-    width: 32px
-    height: 32px
-    border-radius: 50%
-    background-color: $color-acento-botones
-    display: flex
-    align-items: center
-    justify-content: center
-    i
-      color: $white
-      font-size: 0.8em
-
 //- `LineaTiempoD` del 4.2: badge de 40x38 y barra de 758, los dos r=5. Cerrados #E8D5D5;
 //- abierto, el badge #982C03 (número blanco) y el panel #F8EDD3.
 .linea-tiempo-d--cf11
@@ -594,5 +574,50 @@ figcaption
   .mb-cus
     margin-bottom: 2em  !important
 
+
+///////// T13 - Tarj1 — las tres capas del 4.2 ----------------------
+//- La foto mide 396x303 y la barra del pie 396x66 (#E8D5D5, el VC de
+//- acento-botones): cerrada se ve la barra, al pasar el cursor sube el párrafo.
+.crd_hover_txt
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body   
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.25rem
+    bottom: 0
+    //- `left`/`right` para que la barra mida lo que la tarjeta: sin ellos el absolute se
+    //- encoge al contenido y el pie no llega al borde de la foto.
+    left: 0
+    right: 0
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    //- cerrada se ve la barra del XD: 66px = 1,25rem de padding + el icono de 32 + el resto
+    transform: translateY(calc( 100% - 4.125rem ))
+    background-color: $color-acento-botones-vc
+
+  //- el botón circular del XD: 32x32 #982C03 con la punta de flecha blanca
+  .crd_hover_txt--icono
+    width: 32px
+    height: 32px
+    border-radius: 50%
+    background-color: $color-acento-botones
+    display: flex
+    align-items: center
+    justify-content: center
+    i
+      color: $white
+      font-size: 0.8em
   
- 
+  @media (min-width:1200px) and (max-width:1400px)  
+    .crd_hover_txt--body
+      p
+        font-size: 0.85em    
+
+.cursor-pointer
+  .crd_hover_txt, .tarjeta-foto-hover, .nav-holder, .content-card4
+    cursor: pointer    
