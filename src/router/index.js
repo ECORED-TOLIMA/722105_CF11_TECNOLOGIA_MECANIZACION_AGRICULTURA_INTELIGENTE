@@ -14,6 +14,13 @@ const router = createRouter({
       component: Inicio,
     },
     {
+      // El botón "Contenidos" del encabezado (boulder-kit) enlaza con href="#contenidos",
+      // lo que en modo hash navega a la ruta "/contenidos". Se redirige a inicio con el
+      // mismo hash para que scrollBehavior haga el scroll a la sección en vez de romper el router.
+      path: '/contenidos',
+      redirect: { name: 'inicio', hash: '#contenidos' },
+    },
+    {
       path: '/introduccion',
       name: 'introduccion',
       component: () =>
