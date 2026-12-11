@@ -161,7 +161,7 @@
         .bg-3.p-4.h-100
           .bg-5.px-3.py-1.mb-3
             p.mb-0
-              b Ejemplo sobe puntos fuera del lote
+              b Ejemplo sobre puntos fuera del lote
           p.mb-0 Al importar el CSV, la cuadrilla establece que todos los puntos aparecen desplazados con respecto al lindero. Antes de editar sus posiciones, revisa el orden de las columnas y el sistema de referencia de la exportación. Encuentra que se asignó a la capa un sistema distinto del utilizado en campo. Corrige la asignación y comprueba la ubicación de dos puntos conocidos antes de generar el modelo.
 
     separador

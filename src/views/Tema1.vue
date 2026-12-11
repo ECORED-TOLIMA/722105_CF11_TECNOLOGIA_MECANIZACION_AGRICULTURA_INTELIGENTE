@@ -92,7 +92,7 @@
             figure
               img(src="@/assets/curso/temas/t1/icono-3.svg" style="width: 84px")
           .col
-            p.mb-0 La siguiente cartera representada en una tabla, muestra cómo se trasladó la referencia vertical entre dos estaciones. El punto de cambio PC-1 recibe una vista adelante desde la primera estación y una vista atrás desde la segunda. Su cota se mantiene porque ambas lecturas se apoyan en la misma marca:
+            p.mb-0 La siguiente cartera representada en una tabla muestra cómo se trasladó la referencia vertical entre dos estaciones. El punto de cambio PC-1 recibe una vista adelante desde la primera estación y una vista atrás desde la segunda. Su cota se mantiene porque ambas lecturas se apoyan en la misma marca:
 
     .titulo-sexto.color-acento-contenido.mt-4(data-aos="fade-down")
       h5 Tabla 1.

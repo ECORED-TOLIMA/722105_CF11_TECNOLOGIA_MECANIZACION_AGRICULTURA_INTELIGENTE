@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Procesamiento, validación y mejora del levantamiento topográfico de terrenos agrícolas',
     Description:
-      'El componente formativo aborda el procesamiento de los datos de campo, los cálculos topográficos y el uso de software para elaborar e interpretar mapas y planos. Desarrolla la validación de los resultados mediante el análisis de errores, precisión y exactitud, e incorpora el replanteo, la elaboración del informe altimétrico y la implementación de acciones de mejora.',
+      'El componente formativo aborda el procesamiento de los datos de campo, los cálculos topográficos y el uso de <em>software</em> para elaborar e interpretar mapas y planos. Desarrolla la validación de los resultados mediante el análisis de errores, precisión y exactitud, e incorpora el replanteo, la elaboración del informe altimétrico y la implementación de acciones de mejora.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
@@ -166,12 +166,12 @@ export default {
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Software para topografía y agricultura de precisión',
+        titulo: '<em>software</em> para topografía y agricultura de precisión',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '4.1',
-            titulo: 'Software: concepto, características y tipos',
+            titulo: '<em>software</em>: concepto, características y tipos',
             hash: 't_4_1',
           },
           {
@@ -181,7 +181,7 @@ export default {
           },
           {
             numero: '4.3',
-            titulo: 'Software CAD y de procesamiento topográfico',
+            titulo: '<em>software</em> CAD y de procesamiento topográfico',
             hash: 't_4_3',
           },
           {
@@ -459,7 +459,7 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Tolima',
         },
         {
-          nombre: 'Jorge bustos Gómez',
+          nombre: 'Javier Mauricio Oviedo',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Tolima',
         },
