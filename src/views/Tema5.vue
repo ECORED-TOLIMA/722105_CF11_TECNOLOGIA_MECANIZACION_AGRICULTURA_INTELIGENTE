@@ -253,9 +253,21 @@
           p.mb-0 La selección del método depende de la tolerancia, la extensión del trabajo y las condiciones del terreno. Para ubicar puntos por coordenadas se puede utilizar una estación total o un receptor GNSS RTK, según la visibilidad y las condiciones de observación. Para trasladar cotas se puede emplear un nivel óptico o láser. En trazados sencillos, la cinta y la escuadra pueden servir si permiten cumplir la tolerancia prevista.
         p.mt-4.mb-0 Durante la excavación de un canal, una marca de replanteo puede perderse o quedar cubierta. En el siguiente video se muestra cómo utilizar una estaca auxiliar y un croquis de campo para recuperar la posición de la marca y comprobarla antes de continuar con la obra:
 
-    figure.mt-4(data-aos="fade-down")
-      .video
-        iframe(width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+
+    .tarjeta.bg-descarga.p-4.mt-4
+      .row.justify-content-around.align-items-center
+        .col-auto
+          img(src="@/assets/curso/temas/t5/1.svg", style="width: 65px")
+        .col
+          .row.justify-content-between.align-items-center
+            .col.mb-3.mb-sm-0
+              h4.mb-1(style="color: #000000 !important") Cómo recuperar una marca de replanteo en campo
+              p.text-small.mb-0 Durante la excavación de un canal, una marca de replanteo puede perderse o quedar cubierta. En el siguiente documento se muestra cómo utilizar una estaca auxiliar y un croquis de campo para recuperar la posición de la marca y comprobarla antes de continuar con la obra.
+    
+            .col-sm-auto
+              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_Como_recuperar_una_marca_de_replanteo_en_campo.pdf')" target="_blank")
+                span.text-black Descargar
+                i.fas.fa-file-download.text-black
 
     p.mt-4(data-aos="fade-down") Como complemento, la figura 8 muestra cómo se obtienen las indicaciones de corte y relleno para dos puntos de un lote. En el punto A, el terreno está 0,15 m por encima del diseño y se requiere un corte. En el punto B, el terreno está 0,08 m por debajo y se requiere un relleno. Cada indicación se vincula al punto y a la referencia desde la cual se calculó la diferencia:
 

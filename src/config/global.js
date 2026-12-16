@@ -262,7 +262,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/722105_CF11_CFA_DU.pdf',
+        download: 'downloads/722105_CF011_CFA.pdf',
       },
       {
         icono: 'fas fa-download',
