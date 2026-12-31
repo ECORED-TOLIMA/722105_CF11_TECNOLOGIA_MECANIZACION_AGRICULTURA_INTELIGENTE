@@ -10,8 +10,9 @@
     .bloque-texto-g.bloque-texto-g--oscuro.p-4.mt-4(data-aos="fade-down")
       .bloque-texto-g__img(:style="{'background-image': `url(${require_src('@/assets/curso/temas/t5/foto-1.png')})`}")
       .bloque-texto-g__texto.p-4
+        p.mb-0 Después de procesar los datos y preparar los planos, se revisa si los resultados cumplen los requisitos del trabajo. Esa comprobación permite reconocer errores, valorar la precisión de las mediciones y fundamentar las decisiones de replanteo y las acciones de mejora.
         p.mb-0 La calidad de un levantamiento topográfico se comprueba antes de utilizar sus resultados para diseñar un canal, nivelar un lote o ubicar una obra en el terreno. Una cota desplazada puede cambiar la pendiente prevista de un drenaje, y una coordenada mal identificada puede llevar a marcar un punto fuera del trazado aprobado. Las mediciones repetidas, los cierres y las comparaciones con puntos de control permiten detectar estas diferencias y decidir si corresponde corregir un registro, repetir una observación o revisar el procedimiento.
-
+ 
     p.mt-4(data-aos="fade-down") Una vez verificados los resultados, el replanteo permite trasladar al terreno las posiciones y las alturas definidas en el plano. El informe altimétrico documenta las referencias empleadas, los controles realizados y las decisiones tomadas. Si se detecta una falla, ese registro permite identificar qué parte del trabajo se vio afectada, comprobar la corrección y ajustar el procedimiento para evitar que el problema se repita.
 
     separador
@@ -207,6 +208,14 @@
           img(src="@/assets/curso/temas/t5/figura-7.svg" alt="Figura 7 que compara dos series de mediciones respecto a una cota de referencia marcada con una línea discontinua en 0 mm. La serie A tiene tres mediciones agrupadas alrededor de +30 mm. La serie B tiene cuatro mediciones más dispersas y distribuidas a ambos lados de la referencia.").w-100
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_06_Comparacion_entre_dispersion_y_cercania.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo. Comparación entre dispersión y cercanía a una cota de referencia
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
       .col-lg-10
         p.mb-0 Para comprobar la exactitud de las cotas del levantamiento, conviene utilizar puntos de verificación con altura conocida que no hayan intervenido en el ajuste. En cada punto, se resta la cota de referencia de la cota obtenida. El signo indica si el resultado quedó por encima o por debajo de la referencia, y la magnitud de la diferencia se compara con la tolerancia aplicable. Si varios puntos presentan diferencias en el mismo sentido, se revisa la referencia vertical y el procedimiento de medición antes de aceptar las cotas del sector.
 
@@ -278,6 +287,14 @@
           span Comparación de cotas para marcar el corte y el relleno
         figure
           img(src="@/assets/curso/temas/t5/figura-8.svg" alt="Figura 8 que compara las cotas del terreno natural y del diseño en dos puntos de un lote. En el punto A, el terreno está a 100,21 m y el diseño a 100,06 m, por lo que se requiere un corte de 0,15 m. En el punto B, el terreno está a 99,88 m y el diseño a 99,96 m, por lo que se requiere un relleno de 0,08 m.").w-100
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_07_Comparacion_de_cotas.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo. Comparación de cotas para marcar el corte y el relleno
 
     separador
 

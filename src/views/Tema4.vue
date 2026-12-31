@@ -200,7 +200,7 @@
         p El CAD permite dibujar ejes, perfiles, secciones y detalles con sus dimensiones. En el plano de un canal, se utiliza para indicar el ancho del fondo, rotular las cotas y diferenciar la geometría existente de la proyectada. Según el programa, algunas herramientas de cálculo topográfico también pueden estar integradas al entorno de dibujo.
         .cajon.color-primario.p-4.mt-4
           p.mb-0 Al pasar los resultados de un programa a otro, se comprueban las unidades, la ubicación y las cotas. Por ejemplo, se puede contrastar la distancia entre dos puntos de control y revisar la cota de una sección conocida antes de continuar con el plano. Si los archivos se intercambian para el replanteo, también se verifica que correspondan a la revisión aprobada.
-        p.mt-4.mb-0 Una vez comprobadas las cotas del levantamiento, el plano CAD permite comparar el terreno natural con la geometría proyectada del canal. En la figura 7, el terreno se encuentra a 101,00 m en el eje y el fondo se proyecta a 100,00 m. La diferencia indica una profundidad de excavación de 1,00 m en ese punto. El plano también señala el ancho del fondo, medido entre los pies de los taludes; a continuación, se detalla:
+        p.mt-4.mb-0 Una vez comprobadas las cotas del levantamiento, el plano CAD permite comparar el terreno natural con la geometría proyectada del canal. En la figura 6, el terreno se encuentra a 101,00 m en el eje y el fondo se proyecta a 100,00 m. La diferencia indica una profundidad de excavación de 1,00 m en ese punto. El plano también señala el ancho del fondo, medido entre los pies de los taludes; a continuación, se detalla:
       .col-lg-4.mt-4.mt-lg-0
         figure
           img(src="@/assets/curso/temas/t4/foto-marco-2.png").w-100
@@ -212,6 +212,15 @@
           span Sección transversal de un canal agrícola
         figure
           img(src="@/assets/curso/temas/t4/figura-6.svg" alt="Figura 6 que compara el terreno natural con la sección trapezoidal proyectada de un canal agrícola. El eje se indica con una línea vertical discontinua. En ese punto, el terreno natural está a 101,00 m y el fondo a 100,00 m. El fondo tiene 1,50 m de ancho y la zona sombreada representa el área de excavación.").w-100
+
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_05_Seccion_transversal.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo_05_Seccion_transversal
 
     separador
 
@@ -291,7 +300,7 @@
             p.mb-0
               b Ejemplo sobre dos registros para la misma compuerta
           p Dos integrantes de la cuadrilla trabajan sin conexión y registran la misma compuerta con códigos distintos. Al reunir las observaciones en oficina, comparan la ubicación, las fotografías y las notas. Confirman que ambos registros corresponden al mismo elemento, conservan la información complementaria con un solo identificador y documentan el ajuste.
-          p.mb-0 Después de procesar los datos y preparar los planos, se revisa si los resultados cumplen los requisitos del trabajo. Esa comprobación permite reconocer errores, valorar la precisión de las mediciones y fundamentar las decisiones de replanteo y las acciones de mejora.
+
       .col-lg-4
         figure.h-100.mb-0
           img(src="@/assets/curso/temas/t4/ilustracion-3.png").w-100.h-100.object-fit-cover

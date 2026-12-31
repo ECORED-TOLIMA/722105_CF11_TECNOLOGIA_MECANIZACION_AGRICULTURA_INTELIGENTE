@@ -86,7 +86,20 @@
           span Interpolación de una cota entre dos puntos medidos
         figure
           img(src="@/assets/curso/temas/t2/figura-2.svg" alt="Figura 2 que relaciona las cotas de A y B, de 99,62 m y 100,38 m, con la distancia horizontal de 20 m que los separa. La cota interpolada de 100,00 m se ubica a 10 m de A, en el punto medio del tramo.").w-100
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_01_Interpolacion_de_una_cota.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo. Interpolación de una cota entre dos puntos medidos 
+
+    .row.justify-content-center(data-aos="fade-down")
+      .col-lg-10
         p.mt-4.mb-0 El cálculo ubica un punto por el que pasa la curva. Para trazarla en el plano, se necesitan otros puntos de la misma cota. Si entre A y B hay una zanja, un talud o un cambio brusco del relieve, conviene incorporar mediciones que representen ese cambio antes de generar las curvas.
+
+    
 
     .row.justify-content-center.g-0.mt-4(data-aos="fade-down")
       .col-lg-4
@@ -149,7 +162,7 @@
       .col-lg-7
         p Las cotas de diseño indican la altura que se espera obtener después de una intervención. En la nivelación de un lote, se puede definir una superficie con pendiente en una sola dirección o en dos. Para calcular la cota de cada punto se parte de una cota de referencia y se aplica la variación que corresponde a su distancia y a su posición respecto a esa referencia.
         .cajon.color-primario.p-4.mt-4
-          p.mb-0 Suponiendo que se asigna al centroide una cota de diseño de 100,00 m y que la superficie debe descender 0,10 % hacia el sur, con pendiente transversal de 0 %. Esto equivale a una disminución de 0,001 m por cada metro recorrido hacia el sur. Un punto situado 60 m al norte queda 0,06 m por encima de la referencia y su cota de diseño es 100,06 m. En cambio, un punto ubicado 40 m al sur queda 0,04 m por debajo y su cota de diseño es 99,96 m.
+          p.mb-0 Si se asigna al centroide una cota de diseño de 100,00 m y la superficie debe descender 0,10 % hacia el sur, con pendiente transversal de 0 %, la cota disminuye 0,001 m por cada metro. Esto equivale a una disminución de 0,001 m por cada metro recorrido hacia el sur. Un punto situado 60 m al norte queda 0,06 m por encima de la referencia y su cota de diseño es 100,06 m. En cambio, un punto ubicado 40 m al sur queda 0,04 m por debajo y su cota de diseño es 99,96 m.
       .col-lg-5.mt-4.mt-lg-0
         figure
           img(src="@/assets/curso/temas/t2/foto-marco-2.png").w-100
@@ -157,7 +170,7 @@
     .bloque-texto-g.bloque-texto-g--oscuro.p-4.mt-4(data-aos="fade-down")
       .bloque-texto-g__img(:style="{'background-image': `url(${require_src('@/assets/curso/temas/t2/foto-2.png')})`}")
       .bloque-texto-g__texto.p-4
-        p.mb-0 Con las cotas de diseño calculadas, se comparan con las del terreno natural. Si el punto del norte tiene una cota medida de 100,21 m, se requiere un corte de 0,15 m. Si el punto del sur tiene una cota medida de 99,88 m, se requiere un relleno de 0,08 m. Estas diferencias expresan profundidades en puntos específicos. Para estimar volúmenes, se necesita conocer el área a la que se aplica cada diferencia.
+        p.mb-0 Las cotas de diseño calculadas se comparan con las del terreno natural. Si el punto del norte tiene una cota medida de 100,21 m, se requiere un corte de 0,15 m. Si el punto del sur tiene una cota medida de 99,88 m, se requiere un relleno de 0,08 m. Estas diferencias expresan profundidades en puntos específicos. Para estimar volúmenes, se necesita conocer el área a la que se aplica cada diferencia.
 
     p.mt-4(data-aos="fade-down") Antes de utilizar las cotas de diseño para estimar el movimiento de tierra, conviene comprobar que la superficie proyectada responda a la pendiente prevista y pueda compararse con las mediciones del terreno. Para ello, se revisa lo siguiente:
 
@@ -296,6 +309,14 @@
           span Perfil longitudinal del terreno y del fondo proyectado de un canal
         figure
           img(src="@/assets/curso/temas/t2/figura-3.svg" alt="Figura 3 que compara el terreno natural con el fondo proyectado de un canal de 400 m. El fondo desciende de la cota 101,20 m a la cota 100,60 m. A los 200 m, la diferencia entre las dos líneas indica una profundidad de excavación de 0,45 m.").w-100
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_02_Perfil_longitudinal_del_terreno.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo. Perfil longitudinal del terreno y del fondo proyectado de un canal
 
     .row.justify-content-center.mt-4(data-aos="fade-down")
       .col-lg-10

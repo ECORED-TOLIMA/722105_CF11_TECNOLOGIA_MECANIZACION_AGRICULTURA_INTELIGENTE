@@ -23,7 +23,7 @@ export default {
         '<b>Objetivo:</b> validar los resultados de un levantamiento topográfico de terrenos agrícolas mediante el contraste de los datos procesados con los requerimientos técnicos y la normativa aplicable, como base para las acciones de mejora.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
-      titulo_reprobado: 'VUELVE A INTENTARLO',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       mensaje_final_aprobado:
         'Ha superado la actividad y demuestra sólidos conocimientos sobre el componente formativo.',
       mensaje_final_reprobado:
@@ -178,22 +178,22 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'A. +1,00 %',
+              texto: '+1,00 %',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'B. −1,00 %',
+              texto: '−1,00 %',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'C. −0,10 %',
+              texto: '−0,10 %',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'D. +0,10 %',
+              texto: '+0,10 %',
               esCorrecta: false,
             },
           ],
@@ -211,22 +211,22 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'A. A 10 m',
+              texto: 'A 10 m',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'B. A 15 m',
+              texto: 'A 15 m',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'C. A 20 m',
+              texto: 'A 20 m',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'D. A 5 m',
+              texto: 'A 5 m',
               esCorrecta: true,
             },
           ],
@@ -244,22 +244,22 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'A. 99,96 m',
+              texto: '99,96 m',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'B. 100,04 m',
+              texto: '100,04 m',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'C. 99,60 m',
+              texto: '99,60 m',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'D. 100,40 m',
+              texto: '100,40 m',
               esCorrecta: false,
             },
           ],

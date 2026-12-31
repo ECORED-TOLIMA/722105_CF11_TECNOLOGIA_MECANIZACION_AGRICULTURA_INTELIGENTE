@@ -29,7 +29,7 @@
     .row.align-items-start.mt-4(data-aos="fade-down")
       .col-lg-8
         p La cartografía básica representa elementos del territorio que sirven como referencia para ubicar otra información. Incluye rasgos naturales, como el relieve y la red hídrica, y elementos construidos, como vías y edificaciones. En un proyecto agrícola, esta base permite situar el lote, reconocer cómo se llega a él y establecer su relación con los drenajes y caminos cercanos. En Colombia, el Instituto Geográfico Agustín Codazzi (IGAC) establece especificaciones técnicas para los productos de cartografía básica oficial.
-        p El contenido de un mapa depende de su propósito. Un mapa topográfico permite reconocer el relieve y los elementos del terreno. Por ejemplo:
+        p El contenido de un mapa depende de su propósito. Un mapa topográfico permite reconocer el relieve y los elementos del terreno. Otros mapas tienen propósitos distintos:
         .row.mt-5
           .col-md-6.mb-4.mb-md-0
             .tarjeta-avatar
@@ -65,6 +65,14 @@
           span Elementos de un mapa base de un lote agrícola
         figure
           img(src="@/assets/curso/temas/t3/figura-4.svg" alt="Figura 4 que presenta un mapa base de un lote agrícola en coordenadas locales. El límite del lote está trazado en verde, el camino pasa al norte y el drenaje se ubica al este. La figura incluye una flecha del norte, una escala gráfica de 0 a 50 m, una leyenda y la fuente de los datos.").w-100
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_03_elementos_de_un_mapa.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo. Elementos de un mapa base de un lote agrícola
 
     separador
 
@@ -309,6 +317,14 @@
           span Diferencia entre el modelo digital del terreno y el modelo digital de superficie
         figure
           img(src="@/assets/curso/temas/t3/figura-5.svg" alt="Figura 5 que compara el modelo digital del terreno con el modelo digital de superficie a lo largo de un perfil de 100 m. La línea discontinua representa las cotas del suelo. La línea continua se eleva sobre el suelo en el sector con vegetación y en el sector ocupado por una construcción.").w-100
+
+    .row.justify-content-center.mt-4(data-aos="fade-down")
+      .col-lg-6
+        a.anexo.mb-4(:href="obtenerLink('/downloads/Anexo_04_Diferencia_entre_modelo_digital_de_terreno_y_superficie.pdf')" target="_blank")
+          .anexo__icono
+            img(src="@/assets/template/icono-pdf.svg")
+          .anexo__texto
+            p Anexo. Diferencia entre el modelo digital del terreno y el modelo digital de superficie
 
     p.mt-4(data-aos="fade-down") A partir del MDT se pueden generar curvas de nivel para leer cotas, mapas de pendientes para diferenciar sectores por inclinación y mapas de sombras para reconocer las formas del relieve. También se pueden usar colores por intervalos de altura para distinguir zonas altas y bajas. La densidad de las mediciones, su exactitud y la forma en que se incorporan zanjas, bordos y taludes influyen en el detalle que realmente puede interpretarse.
 

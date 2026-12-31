@@ -262,7 +262,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/722105_CF011_CFA.pdf',
+        download: 'downloads/722105_CF011_CFA.zip',
       },
       {
         icono: 'fas fa-download',
@@ -288,7 +288,7 @@ export default {
         'rama de la topografía que determina y representa las cotas y los desniveles del terreno.',
     },
     {
-      termino: 'Banco de Nivel (BM)',
+      termino: 'banco de nivel (BM)',
       significado:
         'punto estable de cota conocida o asignada que sirve de referencia para determinar las cotas de otros puntos.',
     },
